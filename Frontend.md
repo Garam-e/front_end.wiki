@@ -7,13 +7,12 @@
 
 ## library & version
 
-flutter : 1.0.0+1
+> flutter : 1.0.0+1
 
-sdk : >=3.0.6 <4.0.0
+> sdk : >=3.0.6 <4.0.0
 
-library : 
-
-provider: ^6.1.1
+> library : 
+>> provider: ^6.1.1
 intl: ^0.19.0
 share: ^2.0.4
 shared_preferences: ^2.0.8
