@@ -1,62 +1,68 @@
 Welcome to the Garam-e wiki!
-가람이 챗봇 프로젝트 <img src="https://github.com/Garam-e/front_end/blob/main/assets/garam-E.png" width="100" height="100" />
-가천대학교 학생을 위한 챗봇 서비스인 가람이는 2023년 3월부터 2024년 7월까지 운영되었습니다. 이 프로젝트는 학생들의 대학 생활을 더 편리하게 만들기 위해 개발되었습니다. Dart와 Flutter로 구축되었으며 사용자 친화적인 인터페이스를 제공합니다.
+# Grame-e Chatbot Project <img src="https://github.com/Garam-e/front_end/blob/main/assets/garam-E.png" width="100" height="100" /> 
+	
+> **Grame-e is a chatbot service for students at Gachon University. Running from March 2023 to July 2024, the project was developed to make college life more convenient for students. Built on Dart and Flutter, it provides a user-friendly interface**
 
-동영상 소개
-[동영상 바로가기](https://www.youtube.com/watch?v=yLPv_uwIqHI)
+## video introduction
+> https://www.youtube.com/watch?v=yLPv_uwIqHI
 
-개발 환경 및 사용된 기술
-기술 스택: Dart, Flutter
-주요 기능:
+## **Development environment and technology used**
 
-사용자 상호작용을 위한 인터페이스 구현
-사용자 질문에 대한 응답 표시
-가천대학교 계정 인증을 통한 사용자 인식
-개인화된 그리드 메시지 설정
-플러터로 개발되었으며, 다양한 플랫폼에서의 호환성과 성능을 고려하여 구현되었습니다. Dart 언어를 통한 효율적이고 유지보수가 용이한 코드 작성에 중점을 두었습니다.
 
-번역 기능
-사용된 기술: Google Translate API
-기능 설명: 사용자의 질문을 다른 언어로 번역하여 더 넓은 범위의 정보를 제공합니다.
+## **Technology stack: Dart, Flutter**
+> Key Features:
+>> 1. Implementing an interface for user interaction
+>> 2. Show responses to user questions
+>> 3. User recognition through account authentication at Gachon University
+>> 4. Personalized grid message settings
 
-Google Cloud Translate API를 사용하여 다국어 지원을 가능하게 하여 다양한 배경을 가진 학생들에게 서비스를 보다 쉽게 만듭니다.
+**Developed with Flutter, implemented in consideration of compatibility and performance across different platforms. The focus was on efficient, easy-to-maintain code writing through the Dart language**
 
-프로젝트 배경과 목표
-가람이 챗봇 프로젝트는 가천대학교 학생들이 대학 생활 중 겪을 수 있는 다양한 질문에 빠르고 정확한 답변을 제공하는 것을 목표로 합니다. 특히, 우리는 학생들의 실질적인 필요와 편의를 고려한 서비스 개발에 초점을 맞추었으며, 졸업 작품의 의미와 관련하여 특히 그렇습니다. 이를 통해 학생들의 대학 생활이 보다 풍요롭고 편리하게 변화할 것으로 기대합니다.
+### **Translation function**
 
-이것은 가람이 프로젝트의 프론트엔드 부분에 대한 간략한 소개입니다. 우리는 사용자가 쉽게 이해하고 접근할 수 있는 인터페이스를 제공하기 위해 노력했습니다. Dart와 Flutter의 조합은 이러한 목표를 달성하는 데 중요했으며, Google Translate API의 통합을 통해 다국어 지원 범위를 확대했습니다.
+> Technology used: Google Translate API functionality explained: Translate user questions into different languages to provide a wider range of information
 
-주요 기능
-1. 사용자 상호작용 인터페이스
+> The Google Cloud Translate API enables multilingual support, making the service easier for students from diverse backgrounds.
 
-사용자가 쉽고 편리하게 질문할 수 있는 직관적이고 사용자 친화적인 인터페이스를 구현합니다. Flutter 위젯을 활용하여 반응형 디자인을 만들어 모든 종류의 화면 크기에 최적화된 사용자 경험을 제공합니다.
+# **Project background and goals**
 
-2. 사용자 질의에 대한 AI 응답
+> The Game-e Chatbot project aims to provide quick and accurate answers to various questions that Gachon University students may experience during their school years. In particular, we focused on the development of services that take into account the practical needs and convenience of students, especially with the meaning of graduation works. Through this, we expect students' college lives to change more abundantly and conveniently.
 
-최신 자연어 처리 기술을 사용하여 사용자의 질문을 이해하고 실시간으로 관련성 있는 정확한 정보를 제공하는 AI 기반 챗봇을 구현합니다. 이를 통해 사용자는 학교 생활과 관련된 다양한 질문에 즉각적인 답변을 받을 수 있습니다.
+---
 
-3. 가천대학교 계정 인증을 통한 사용자 인식
+> This is a brief introduction to the front-end part of the Grame-e project. We have worked to provide an easy-to-understand, accessible interface for users. The combination of Dart and Flutter was key to achieving this goal, and the integration of the Google Translate API expanded the scope of the project by enabling multilingual support
+ 
+# Key Feature
 
-OAuth 인증 방법을 사용하여 가천대학교 계정을 통한 사용자 인증을 진행하여 보안을 강화하고 각 학생에게 개인화된 서비스를 제공합니다.
+**1. User Interaction Interface**   
+> Implement an interface that is intuitive and user-friendly, allowing users to easily and conveniently ask questions. Utilize Flutter widgets to create a responsive design, providing an optimized user experience for all types of screen sizes.    
+  
+**2. AI Responses to User Queries**  
+> Implement an AI-based chatbot that uses the latest natural language processing technology to understand users' questions and provide relevant, accurate information in real-time. This allows users to receive immediate answers to a variety of questions related to school life.   
 
-4. 개인화된 그리드 메시지 설정
+**3. Gaechon University Account Authentication for User Recognition**   
+> proceed with user authentication using Gaechon University accounts through the OAuth authentication method, thereby enhancing security and enabling personalized services for each student.   
 
-사용자는 자신의 선호도와 필요에 따라 메시지 표시 방식을 조절하고, Flutter의 유연한 레이아웃 시스템을 사용하여 다양한 그리드 형식을 쉽게 설정할 수 있습니다.
+**4. Personalized Grid Message Settings**   
+> Users can adjust the message display mode according to their preferences and needs, and easily set up various grid formats using Flutter's flexible layout system.   
 
-5. 번역 기능
+**5. Translation Feature**   
+> Quickly translate users' questions into various languages using the Google Translate API, supporting international students to use the service without inconvenience.   
 
-Google Translate API를 사용하여 사용자의 질문을 빠르게 다양한 언어로 번역하여 국제 학생들이 불편함 없이 서비스를 이용할 수 있도록 지원합니다.
+**6. Developed with the Flutter Library Considering Compatibility & Performance Across Various Platforms**
+> Developed using the Dart language and the Flutter framework to ensure cross-platform compatibility, with a focus on performance optimization and ease of maintenance.
 
-6. 다양한 플랫폼에서의 호환성과 성능을 고려하여 플러터 라이브러리로 개발
 
-다양한 플랫폼 간의 호환성을 보장하기 위해 Dart 언어와 Flutter 프레임워크를 사용하여 개발되었습니다. 성능 최적화와 유지보수의 용이성에 중점을 두었습니다.
+## Getting Started
 
-시작하기
-이 프로젝트는 플러터 애플리케이션의 출발점입니다.
-이것이 처음이라면 다음 자료들이 도움이 될 수 있습니다:
+> This project is a starting point for a Flutter application.   
+> A few resources to get you started if this is your first Flutter project:   
+> - [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)   
+> - [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)      
+> For help getting started with Flutter development, view the
+[online documentation](https://docs.flutter.dev/), which offers tutorials,
+samples, guidance on mobile development, and a full API reference.
 
-[랩: 첫 번째 플러터 앱 작성](https://docs.flutter.dev/get-started/codelab)
-[Cookbook: 유용한 플러터 샘플들](https://docs.flutter.dev/cookbook)
-플러터 개발을 시작하는 데 도움이 필요하면
-[온라인 문서](https://docs.flutter.dev/)를 참조하십시오. 튜토리얼,
-샘플, 모바일 개발 안내 및 전체 API 참조가 제공됩니다.
+
+
+
