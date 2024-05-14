@@ -23,8 +23,8 @@ cupertino_icons: ^1.0.2
 
 ## clone
 
-1. If you create a flutter project, you can check the lib folder.
-2. Go to the lib folder through the terminal 
+>1. If you create a flutter project, you can check the lib folder.
+>2. Go to the lib folder through the terminal 
 
 https://github.com/Garam-e/front_end/tree/main/lib
 
