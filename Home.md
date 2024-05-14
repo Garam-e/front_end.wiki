@@ -35,17 +35,20 @@ Welcome to the Garam-e wiki!
 # Key Feature
 
 > **1. User Interaction Interface**   
-
 >> Implement an interface that is intuitive and user-friendly, allowing users to easily and conveniently ask questions. Utilize Flutter widgets to create a responsive design, providing an optimized user experience for all types of screen sizes.   
 
 > **2. AI Responses to User Queries**  
 >> Implement an AI-based chatbot that uses the latest natural language processing technology to understand users' questions and provide relevant, accurate information in real-time. This allows users to receive immediate answers to a variety of questions related to school life.   
+
 > **3. Gaechon University Account Authentication for User Recognition**   
 >> proceed with user authentication using Gaechon University accounts through the OAuth authentication method, thereby enhancing security and enabling personalized services for each student.   
+
 > **4. Personalized Grid Message Settings**   
 >> Users can adjust the message display mode according to their preferences and needs, and easily set up various grid formats using Flutter's flexible layout system.   
+
 > **5. Translation Feature**   
 >> Quickly translate users' questions into various languages using the Google Translate API, supporting international students to use the service without inconvenience.   
+
 > **6. Developed with the Flutter Library Considering Compatibility & Performance Across Various Platforms**
 >> Developed using the Dart language and the Flutter framework to ensure cross-platform compatibility, with a focus on performance optimization and ease of maintenance.
 
