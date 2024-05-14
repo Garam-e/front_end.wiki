@@ -80,6 +80,38 @@ However, some settings will need to be modified.
 
 Differences occur in the format of data returned for each API. The most important thing is to return only the translated content.
 
+# directory instruction
+
+**front_end-main
+┣ assets
+┣ lib
+┃ ┗ provider
+┣ linux
+┃ ┗ flutter
+┣ macos
+┃ ┣ Flutter
+┃ ┣ Runner
+┃ ┃ ┣ Assets.xcassets
+┃ ┃ ┃ ┗ AppIcon.appiconset
+┃ ┃ ┣ Base.lproj
+┃ ┃ ┗  Configs
+┃ ┗  Runner.xcodeproj
+┣ test
+┣ web
+┃ ┗ icons
+┣ windows
+┃ ┣ flutter
+┃ ┣ runner
+┃ ┃ ┗  resources
+┃ ┣ .gitignore
+┃ ┗ CMakeLists.txt
+┣ .gitignore
+┣ .metadata
+┣ analysis_options.yaml
+┣ pubspec.lock
+┣ pubspec.yaml
+┗ [README.md](http://readme.md/)**
+
 ## **Getting Started**
 
 This project is a starting point for a Flutter application.
