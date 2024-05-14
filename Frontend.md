@@ -81,7 +81,7 @@ However, some settings will need to be modified.
 
 Differences occur in the format of data returned for each API. The most important thing is to return only the translated content.
 
-**Getting Started**
+## **Getting Started**
 
 This project is a starting point for a Flutter application.
 
