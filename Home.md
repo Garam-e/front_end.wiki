@@ -35,7 +35,7 @@ Welcome to the Garam-e wiki!
 # Key Feature
 
 > **1. User Interaction Interface**   
-    > Implement an interface that is intuitive and user-friendly, allowing users to easily and conveniently ask questions. Utilize Flutter widgets to create a responsive design, providing an optimized user experience for all types of screen sizes.      
+    >> Implement an interface that is intuitive and user-friendly, allowing users to easily and conveniently ask questions. Utilize Flutter widgets to create a responsive design, providing an optimized user experience for all types of screen sizes.      
 > **2. AI Responses to User Queries**  
 > Implement an AI-based chatbot that uses the latest natural language processing technology to understand users' questions and provide relevant, accurate information in real-time. This allows users to receive immediate answers to a variety of questions related to school life.   
 > **3. Gaechon University Account Authentication for User Recognition**   
