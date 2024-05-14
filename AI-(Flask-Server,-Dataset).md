@@ -117,6 +117,7 @@ if __name__ == "__main__":
 | 총장실 | 총장님이 궁금해요 | 총장님에 대해 알려드릴게요. 현재 가천대학교 총장님은 이길여 총장님으로, 항상 학생들을 위해 힘써주시는 분이에요. 버튼을 누르면 현 총장님의 인사말, 프로필, 포토갤러리, 메시지를 확인할 수 있어요. |  https://www.gachon.ac.kr/kor/641/subview.do https://www.gachon.ac.kr/kor/643/subview.do https://www.gachon.ac.kr/kor/644/subview.do https://www.gachon.ac.kr/kor/830/subview.do | 인사말 프로필 포토갤러리 메시지 |
 
 - 웹크롤링 데이터셋
+
     - **공지사항, 학사일정, 학사메뉴, 도서관 좌석** 실시간 데이터 제공
     - 가천대학교 사이트에서 크롤링하여 수집 후 가공
     - 라이브러리: BeautifulSoup
