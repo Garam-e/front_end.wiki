@@ -110,7 +110,7 @@ Differences occur in the format of data returned for each API. The most importan
 ┣ analysis_options.yaml   
 ┣ pubspec.lock   
 ┣ pubspec.yaml   
-┗ [README.md](http://readme.md/)**   
+┗ README.md   
 
 ## **Getting Started**
 
