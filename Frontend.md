@@ -25,9 +25,7 @@ cupertino_icons: ^1.0.2
 
 > 1. If you create a flutter project, you can check the lib folder.
 > 2. Go to the lib folder through the terminal 
-
 > https://github.com/Garam-e/front_end/tree/main/lib
-
 > Proceed with the git clone to the address above.
 
     ```html
@@ -64,21 +62,16 @@ cupertino_icons: ^1.0.2
 
 ## API Setting
 
-1. Access the google cloud API and go to the console. Create one project
-
-2. Search Cloud Translation API and click Enable button
-
-3. Copy API keys from User Credentials > API Keys > Additional Information.
-
-4. Among the downloaded files, insert the key that you copied from Google API.dart with the String apiKey = 'example' instead of the sample.
+> 1. Access the google cloud API and go to the console. Create one project
+> 2. Search Cloud Translation API and click Enable button
+> 3. Copy API keys from User Credentials > API Keys > Additional Information.
+> 4. Among the downloaded files, insert the key that you copied from Google API.dart with the String apiKey = 'example' instead of the sample.
 
 ### other API setting
 
-If you don't want Google API, you can use something else. This project has already been carried out through papago API as well as google API.
-
-However, some settings will need to be modified.
-
-Differences occur in the format of data returned for each API. The most important thing is to return only the translated content.
+> If you don't want Google API, you can use something else. This project has already been carried out through papago API as well as google API.
+> However, some settings will need to be modified.
+> Differences occur in the format of data returned for each API. The most important thing is to return only the translated content.
 
 # directory instruction
 
@@ -114,11 +107,8 @@ front_end
 
 ## **Getting Started**
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [[Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)](https://docs.flutter.dev/get-started/codelab)
-- [[Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the [[online documentation](https://docs.flutter.dev/)](https://docs.flutter.dev/), which offers tutorials, samples, guidance on mobile development, and a full API reference.
+> This project is a starting point for a Flutter application.   
+> A few resources to get you started if this is your first Flutter project:   
+> - [[Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)](https://docs.flutter.dev/get-started/codelab)
+> - [[Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)](https://docs.flutter.dev/cookbook)   
+> For help getting started with Flutter development, view the [[online documentation](https://docs.flutter.dev/)](https://docs.flutter.dev/), which offers tutorials, samples, guidance on mobile development, and a full API reference.
