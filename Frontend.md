@@ -23,29 +23,29 @@ cupertino_icons: ^1.0.2
 
 ## clone
 
->1. If you create a flutter project, you can check the lib folder.
->2. Go to the lib folder through the terminal 
+> 1. If you create a flutter project, you can check the lib folder.
+> 2. Go to the lib folder through the terminal 
 
-https://github.com/Garam-e/front_end/tree/main/lib
+> https://github.com/Garam-e/front_end/tree/main/lib
 
-Proceed with the git clone to the address above.
+> Proceed with the git clone to the address above.
 
-```html
-cd lib
-git clone https://github.com/Garam-e/front_end/tree/main/lib
-```
+    ```html
+    cd lib
+    git clone https://github.com/Garam-e/front_end/tree/main/lib
+    ```
 
-1. In lib folder, go to serverFunction.dart,  setting_API.dart.
-2. In both files, change the value of the String httpServer to the backend api address.
-3. Leave the lib, create the assets folder, and clone
+> 1. In lib folder, go to serverFunction.dart,  setting_API.dart.
+> 2. In both files, change the value of the String httpServer to the backend api address.
+> 3. Leave the lib, create the assets folder, and clone
     
     ```html
     > cd assets
     > git clone https://github.com/Garam-e/front_end/tree/main/assets
     ```
     
-4. Now let's set up the library through .yaml
-5. Library settings by referring to the yaml file on GitHub
+> 4. Now let's set up the library through .yaml
+> 5. Library settings by referring to the yaml file on GitHub
     
     ```html
     dependencies:
@@ -60,7 +60,7 @@ git clone https://github.com/Garam-e/front_end/tree/main/lib
       cupertino_icons: ^1.0.2
     ```
     
-6. Error may occur in test.dart. Remove “const” command from where it occurs
+> 6. Error may occur in test.dart. Remove “const” command from where it occurs
 
 ## API Setting
 
