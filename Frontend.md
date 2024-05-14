@@ -13,11 +13,11 @@
 
 > library : 
 >> provider: ^6.1.1
-intl: ^0.19.0
-share: ^2.0.4
-shared_preferences: ^2.0.8
-dots_indicator: ^3.0.0
-url_launcher: ^6.0.0-nullsafety.2
+>> intl: ^0.19.0
+>> share: ^2.0.4
+>> shared_preferences: ^2.0.8
+>> dots_indicator: ^3.0.0
+>> url_launcher: ^6.0.0-nullsafety.2
 
 cupertino_icons: ^1.0.2
 
