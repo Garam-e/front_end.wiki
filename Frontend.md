@@ -2,8 +2,8 @@
 
 ## Conditions for executing
 
-1. flutter
-2. emulator-android or something
+> 1. flutter
+> 2. emulator-android or something
 
 ## library & version
 
