@@ -1,7 +1,7 @@
 github Flask repository url:
 https://github.com/Garam-e/Flask
 
-## 프로젝트 Wiki 페이지 [KOR]
+# 프로젝트 Wiki 페이지
 
 ### 프로젝트 개요
 이 프로젝트는 Flask 웹 애플리케이션으로, 다양한 웹사이트에서 데이터를 크롤링하고, 크롤링한 데이터를 기반으로 질문에 대한 답변을 제공하는 시스템입니다. 주요 기능은 다음과 같습니다:
@@ -106,114 +106,42 @@ if __name__ == "__main__":
 
 이 코드는 로컬 서버에서 Flask 애플리케이션을 실행한 후, 사용자가 입력한 질문에 대해 가장 적합한 답변을 반환합니다. 응답 데이터는 JSON 형식으로 반환되며, 각 키와 값을 출력합니다.
 
-### Dataset
+## Dataset
 가천대학교 공식 데이터를 수집 후 가공하여 사용
-* qna 파일
-        - 가천대학교 홈페이지를 기반으로 주요 카테고리 분류
-* 웹크롤링
+- qna 데이터셋
+    - 유저의 질문과 유사도가 높은 답변과 관련 링크를 제공
+    - 데이터셋 구조
 
+| 소분류 | 질문 | 답변 | 링크 | 버튼이름 |
+| --- | --- | --- | --- | --- |
+| 총장실 | 총장님이 궁금해요 | 총장님에 대해 알려드릴게요. 현재 가천대학교 총장님은 이길여 총장님으로, 항상 학생들을 위해 힘써주시는 분이에요. 버튼을 누르면 현 총장님의 인사말, 프로필, 포토갤러리, 메시지를 확인할 수 있어요. |  https://www.gachon.ac.kr/kor/641/subview.do https://www.gachon.ac.kr/kor/643/subview.do https://www.gachon.ac.kr/kor/644/subview.do https://www.gachon.ac.kr/kor/830/subview.do | 인사말 프로필 포토갤러리 메시지 |
 
-## Project Wiki Page [ENG]
+- 웹크롤링 데이터셋
+    - **공지사항, 학사일정, 학사메뉴, 도서관 좌석** 실시간 데이터 제공
+    - 가천대학교 사이트에서 크롤링하여 수집 후 가공
+    - 라이브러리: BeautifulSoup
+### 관련 코드
 
-### Project Overview
-This project is a Flask web application that crawls data from various websites and provides answers to questions based on the crawled data. The main features include:
-- Crawling website notices
-- Crawling academic schedules
-- Crawling library seat information
-- Crawling cafeteria menus
-- Providing the best answers to questions
-
-### Installation Environment
-#### Requirements
-- Python 3.7 or higher
-- pip (Python package manager)
-
-#### Installation Steps
-1. Clone the project:
-    ```bash
-    git clone https://github.com/your-repo/your-project.git
-    cd your-project
-    ```
-
-2. Install the required libraries:
-    ```bash
-    pip install -r requirements.txt
-    ```
-
-3. Create the `dataset` folder and ensure the necessary JSON files can be stored in it.
-
-4. Run the Flask application:
-    ```bash
-    python app.py
-    ```
-
-### Libraries
-#### Main Libraries
-- `Flask`: Used as the web application framework.
-- `apscheduler`: Used to schedule and execute tasks regularly.
-- `flasgger`: Provides automatic generation and display of API documentation via Swagger UI.
-- `json`: Used to save and load data in JSON format.
-
-#### Additional Libraries
-- `question_processing`: Module for processing questions and selecting the best answer.
-- `crawler`: Module for crawling data from various websites.
-- `httpx`: HTTP client used for fetching data from web pages.
-- `BeautifulSoup`: HTML parsing library used for extracting desired data from web pages.
-- `torch`, `sentence_transformers`: Used for embedding questions and finding similar questions.
-- `pandas`: Used for handling data frames.
-- `numpy`: Used for numerical data processing.
-
-### Detailed API Explanation
-#### GET /get-question/<question>
-Returns the best answer for the given question.
-
-- **URL**: `/get-question/<question>`
-- **Method**: `GET`
-- **URL Parameters**:
-    - `question` (string): The user's question
-- **Response**:
-    - `answer` (string): The best answer to the question
-    - `button_name` (string): The button name
-    - `link` (string): The relevant link
-    - `question` (string): The processed question
-
-#### Example Request
-```bash
-curl -X GET "http://localhost:5000/get-question/What is the availability of library seats?"
-```
-
-#### Example Response
-```json
-{
-  "answer": "The current library seat information is ...",
-  "button_name": "Check Library Seats",
-  "link": "http://library.example.com/seats",
-  "question": "What is the availability of library seats?"
-}
-```
-
-### Example Code
-#### Example 1: Requesting an Answer to a Question
-The code below runs the Flask application and sends a GET request to the `/get-question` endpoint to get an answer to a question.
-
+#### 전체 공지 크롤링
 ```python
-import requests
+import httpx
+from bs4 import BeautifulSoup
 
-def get_answer(question):
-    url = f"http://localhost:5000/get-question/{question}"
-    response = requests.get(url)
-    if response.status_code == 200:
-        data = response.json()
-        print(f"Question: {data['question']}")
-        print(f"Answer: {data['answer']}")
-        print(f"Link: {data['link']}")
-        print(f"Button Name: {data['button_name']}")
-    else:
-        print("Error:", response.status_code)
-
-if __name__ == "__main__":
-    question = "What is the availability of library seats?"
-    get_answer(question)
+def crawl_notices():
+    url = 'https://www.gachon.ac.kr/kor/7986/subview.do'
+    response = httpx.get(url)
+    soup = BeautifulSoup(response.text, 'html.parser')
+    notices = [item.get_text().strip() for item in soup.find_all('td', 'td-subject')[:5]]
+    return notices
 ```
+- **설명**: 이 함수는 가천대학교 공지사항 페이지에서 최근 5개의 공지 제목을 크롤링합니다. `httpx`를 사용해 페이지 HTML을 가져오고, `BeautifulSoup`으로 파싱하여 공지 제목을 추출합니다.
 
-This code runs the Flask application on the local server and returns the most suitable answer to the user's question. The response data is returned in JSON format, and each key and value is printed out.
+#### 중앙도서관 좌석 크롤링
+```python
+def crawl_library_seats(type='READING', libno='2'):
+    url = 'https://lib.gachon.ac.kr/main/seatAjax'
+    params = {'type': type, 'libno': libno, 'time': int(time.time() * 1000)}
+    response = httpx.get(url, params=params)
+    return response.json()
+```
+- **설명**: 이 함수는 중앙도서관 좌석 정보를 가져옵니다. `httpx`를 사용해 AJAX 요청을 보내고, 좌석 상태를 JSON 형식으로 반환받아 파싱합니다. `params`로 요청 파라미터를 전달하여 필요한 좌석 정보를 얻습니다.
