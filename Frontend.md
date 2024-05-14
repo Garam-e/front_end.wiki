@@ -5,7 +5,7 @@
 > 1. flutter
 > 2. emulator-android or something
 
-## library & version
+## Library & Version
 
 > flutter : 1.0.0+1   
 > sdk : >=3.0.6 <4.0.0  
@@ -23,24 +23,24 @@
 > 1. flutter 프로젝트를 생성하면 lib 폴더를 확인할 수 있습니다.
 > 2. 터미널을 통해 lib 폴더로 이동하십시오. 
 > https://github.com/Garam-e/front_end/tree/main/lib
-> Proceed with the git clone to the address above.
+> 위 주소로 git 클론을 진행합니다.
 
     ```html
     cd lib
     git clone https://github.com/Garam-e/front_end/tree/main/lib
     ```
 
-> 3. In lib folder, go to serverFunction.dart,  setting_API.dart.
-> 4. In both files, change the value of the String httpServer to the backend api address.
-> 5. Leave the lib, create the assets folder, and clone
+> 3. lib 폴더에서 serverFunction.dart, setting_API.dart로 이동합니다.
+> 4. 두 파일 모두에서 String httpServer의 값을 백엔드 api 주소로 변경합니다.
+> 5. lib을 나와서 assets 폴더를 생성하고 클론을 진행합니다.
     
     ```html
     > cd assets
     > git clone https://github.com/Garam-e/front_end/tree/main/assets
     ```
     
-> 6. Now let's set up the library through .yaml
-> 7. Library settings by referring to the yaml file on GitHub
+> 6. 이제 .yaml을 통해 라이브러리를 설정합시다.
+> 7. GitHub의 yaml 파일을 참조하여 라이브러리 설정을 합니다.
     
     ```html
     dependencies:
@@ -55,22 +55,22 @@
       cupertino_icons: ^1.0.2
     ```
     
-> 6. Error may occur in test.dart. Remove “const” command from where it occurs
+> 8. test.dart에서 오류가 발생할 수 있습니다. 발생하는 곳에서 “const” 명령어를 제거하십시오.
 
-## API Setting
+## API 설정
 
-> 1. Access the google cloud API and go to the console. Create one project
-> 2. Search Cloud Translation API and click Enable button
-> 3. Copy API keys from User Credentials > API Keys > Additional Information.
-> 4. Among the downloaded files, insert the key that you copied from Google API.dart with the String apiKey = 'example' instead of the sample.
+> 1. Google Cloud API에 접속하고 콘솔로 이동합니다. 하나의 프로젝트를 생성합니다.
+> 2. Cloud Translation API를 검색하고 활성화 버튼을 클릭합니다.
+> 3. 사용자 인증 정보 > API 키 > 추가 정보에서 API 키를 복사합니다.
+> 4. 다운로드한 파일 중에서, Google API.dart에서 복사한 키를 String apiKey = 'example' 샘플 대신에 넣습니다.
 
-### other API setting
+### 기타 API 설정
 
-> If you don't want Google API, you can use something else. This project has already been carried out through papago API as well as google API.
-> However, some settings will need to be modified.
-> Differences occur in the format of data returned for each API. The most important thing is to return only the translated content.
+> Google API를 원하지 않는다면 다른 것을 사용할 수 있습니다. 이 프로젝트는 이미 papago API를 통해서도 진행되었습니다.
+> 그러나 몇 가지 설정을 수정해야 할 것입니다.
+> 각 API마다 반환되는 데이터의 형식에서 차이가 발생합니다. 가장 중요한 것은 번역된 내용만 반환하는 것입니다.
 
-# directory instruction
+# 디렉토리 설명
 
 front_end  
 ┣ assets   
@@ -102,10 +102,10 @@ front_end
 ┣ pubspec.yaml   
 ┗ README.md   
 
-## **Getting Started**
+## **시작하기**
 
-> This project is a starting point for a Flutter application.   
-> A few resources to get you started if this is your first Flutter project:   
+> 이 프로젝트는 Flutter 애플리케이션의 시작점입니다.   
+> 이게 첫 Flutter 프로젝트라면 시작할 수 있는 몇 가지 리소스:   
 > - [[Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)](https://docs.flutter.dev/get-started/codelab)
 > - [[Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)](https://docs.flutter.dev/cookbook)   
-> For help getting started with Flutter development, view the [[online documentation](https://docs.flutter.dev/)](https://docs.flutter.dev/), which offers tutorials, samples, guidance on mobile development, and a full API reference.
+> Flutter 개발을 시작하는 데 도움이 필요하다면 [[online documentation](https://docs.flutter.dev/)](https://docs.flutter.dev/)를 참조하십시오. 이 문서에는 튜토리얼, 샘플, 모바일 개발에 대한 안내, 그리고 전체 API 참조가 있습니다.
