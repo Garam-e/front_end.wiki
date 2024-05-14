@@ -82,7 +82,7 @@ Differences occur in the format of data returned for each API. The most importan
 
 # directory instruction
 
-**front_end-main
+**front_end-main   
 ┣ assets   
 ┣ lib   
 ┃ ┗ provider   
