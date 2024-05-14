@@ -83,34 +83,34 @@ Differences occur in the format of data returned for each API. The most importan
 # directory instruction
 
 **front_end-main
-┣ assets
-┣ lib
-┃ ┗ provider
-┣ linux
-┃ ┗ flutter
-┣ macos
-┃ ┣ Flutter
-┃ ┣ Runner
-┃ ┃ ┣ Assets.xcassets
-┃ ┃ ┃ ┗ AppIcon.appiconset
-┃ ┃ ┣ Base.lproj
-┃ ┃ ┗  Configs
-┃ ┗  Runner.xcodeproj
-┣ test
-┣ web
-┃ ┗ icons
-┣ windows
-┃ ┣ flutter
-┃ ┣ runner
-┃ ┃ ┗  resources
-┃ ┣ .gitignore
-┃ ┗ CMakeLists.txt
-┣ .gitignore
-┣ .metadata
-┣ analysis_options.yaml
-┣ pubspec.lock
-┣ pubspec.yaml
-┗ [README.md](http://readme.md/)**
+┣ assets   
+┣ lib   
+┃ ┗ provider   
+┣ linux   
+┃ ┗ flutter   
+┣ macos   
+┃ ┣ Flutter   
+┃ ┣ Runner   
+┃ ┃ ┣ Assets.xcassets   
+┃ ┃ ┃ ┗ AppIcon.appiconset   
+┃ ┃ ┣ Base.lproj   
+┃ ┃ ┗  Configs   
+┃ ┗  Runner.xcodeproj   
+┣ test   
+┣ web   
+┃ ┗ icons   
+┣ windows   
+┃ ┣ flutter   
+┃ ┣ runner   
+┃ ┃ ┗  resources   
+┃ ┣ .gitignore   
+┃ ┗ CMakeLists.txt   
+┣ .gitignore   
+┣ .metadata   
+┣ analysis_options.yaml   
+┣ pubspec.lock   
+┣ pubspec.yaml   
+┗ [README.md](http://readme.md/)**   
 
 ## **Getting Started**
 
