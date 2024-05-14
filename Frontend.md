@@ -20,8 +20,8 @@
 
 ## clone
 
-> 1. If you create a flutter project, you can check the lib folder.
-> 2. Go to the lib folder through the terminal 
+> 1. flutter 프로젝트를 생성하면 lib 폴더를 확인할 수 있습니다.
+> 2. 터미널을 통해 lib 폴더로 이동하십시오. 
 > https://github.com/Garam-e/front_end/tree/main/lib
 > Proceed with the git clone to the address above.
 
